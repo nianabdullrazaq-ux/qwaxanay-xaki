@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قاوەخانەی خاکی</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Tahoma, sans-serif;
+  background:#111;
+  color:white;
+  direction:rtl;
+}
+
+header{
+  background:#3e2723;
+  padding:25px;
+  text-align:center;
+}
+
+header h1{
+  margin:0;
+  font-size:32px;
+}
+
+nav{
+  background:#2c1a16;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:white;
+  padding:15px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover{
+  background:#6d4c41;
+}
+
+section{
+  padding:50px 20px;
+  text-align:center;
+}
+
+h2{
+  color:#c7a17a;
+}
+
+table{
+  margin:auto;
+  width:85%;
+  border-collapse:collapse;
+}
+
+th, td{
+  border:1px solid #555;
+  padding:12px;
+}
+
+th{
+  background:#3e2723;
+}
+
+.gallery img{
+  width:250px;
+  margin:10px;
+  border-radius:10px;
+  transition:0.4s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+}
+
+.call-btn{
+  display:inline-block;
+  background:#6d4c41;
+  padding:12px 25px;
+  border-radius:6px;
+  color:white;
+  text-decoration:none;
+  margin-top:10px;
+}
+
+.call-btn:hover{
+  background:#4e342e;
+}
+
+footer{
+  background:#3e2723;
+  text-align:center;
+  padding:20px;
+  margin-top:30px;
+}
+
+@media(max-width:600px){
+  table{width:100%;}
+  .gallery img{width:90%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>قاوەخانەی خاکی</h1>
+<p>باشترین قاوە لە ژینگەیەکی ئارامدا ☕</p>
+</header>
+
+<nav>
+<a href="#home">سەرەکی</a>
+<a href="#menu">مێنیو</a>
+<a href="#about">دەربارەی ئێمە</a>
+<a href="#gallery">وێنەکان</a>
+<a href="#contact">پەیوەندیکردن</a>
+</nav>
+
+<section id="home">
+<h2>بەخێربێن</h2>
+<p>لە قاوەخانەی خاکی خۆت خۆشحاڵ بکەوە بە قاوەی کوالێتی بەرز.</p>
+<img src="https://via.placeholder.com/700x300?text=قەھوە" width="80%">
+</section>
+
+<section id="menu">
+<h2>مێنیوی ئێمە</h2>
+<table>
+<tr>
+<th> خواردنەوەکان </th>
+<th>نرخ</th>
+</tr>
+<tr><td>ئێسپرێسۆ</td><td>$2.50</td></tr>
+<tr><td>لاتێ</td><td>$3.50</td></tr>
+<tr><td>کاپۆچینۆ</td><td>$3.00</td></tr>
+<tr><td>مۆچا</td><td>$3.50</td></tr>
+<tr><td>چا</td><td>$2.00</td></tr>
+</table>
+</section>
+
+<section id="about">
+<h2>دەربارەی ئێمە</h2>
+<p>
+قاوەخانەی خاکی لە ھەولێر دامەزرابوو بۆ پێشکەشکردنی باشترین قاوە و خزمەتگوزاری.
+ئامانجمان ئەوەیە کڕیاران هەمیشە خۆشحاڵ بن.
+</p>
+</section>
+
+<section id="gallery">
+<h2>وێنەکان</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/250x150?text=1">
+<img src="https://via.placeholder.com/250x150?text=2">
+<img src="https://via.placeholder.com/250x150?text=3">
+</div>
+</section>
+
+<section id="contact">
+<h2>پەیوەندیدان</h2>
+<p>ناونیشان: ھەولێر، عێراق</p>
+<p>ئیمەیل: nianabdullrazaq@gmail.com</p>
+
+<a class="call-btn" href="tel:07502153906">
+📞 پەیوەندی بکە: 0750 215 39 06
+</a>
+</section>
+
+<footer>
+<p>© 2026 قاوەخانەی خاکی - هەموو مافەکان پارێزراون</p>
+</footer>
+
+</body>
+</html> 
